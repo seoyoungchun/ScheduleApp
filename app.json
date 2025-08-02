@@ -4,13 +4,13 @@
     "slug": "ScheduleApp",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/schedule-icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "backgroundColor": "#f1f3f4",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "hideExpoLoadingScreen": true
     },
     "ios": {
       "supportsTablet": true
@@ -20,10 +20,23 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_MEDIA_AUDIO"
+      ],
+      "package": "com.seoyoungchun.ScheduleApp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3d655ffd-382a-49bb-af27-38116ab7d5fa"
+      }
     }
   }
 }
